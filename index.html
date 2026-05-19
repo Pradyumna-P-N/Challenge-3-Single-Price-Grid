@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800" rel="stylesheet">
+  
+  <title>Frontend Mentor | Single Price Grid Component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      background-color: whitesmoke;
+      display: grid;
+      grid-template-columns: 0.5fr 1fr 1fr 0.5fr;
+      grid-template-rows: 0.5fr 1fr 1fr 0.5fr;
+    }
+
+    .container{
+      grid-area: 2 / 2 / 4 / 4;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 0.5fr 1.25fr;
+    }
+
+    .top-full{
+      background-color: white;
+      grid-area: 1 / 1 / 2 / 3;
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+    }
+
+    h1{
+      color:hsl(179, 62%, 43%);
+    }
+
+    .yellow{
+      color:hsl(71, 73%, 54%);
+    }
+
+    .normal{
+      font-weight: 100;
+      font-size: 14px;
+      color:hsl(218, 22%, 67%);
+    }
+
+    .bottom-left{
+      grid-area: 2 / 1 / 3 / 2;
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      background-color:hsl(179, 62%, 43%);
+    }
+
+    .content{
+      color:hsl(204, 43%, 93%);
+    }
+
+    span{
+      font-size: 40px;
+      font-weight: 700;
+    }
+
+    .bg-yellow{
+      text-align: center;
+      background-color:hsl(71, 73%, 54%);
+    }
+
+    .bottom-right{
+      grid-area: 2 / 2 / 3 / 3;
+      background-color: hsl(180, 48%, 49%);
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      gap: 2px;;
+    }
+
+    footer{
+      grid-column: 3 / 1;
+      grid-row: 4 / 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    *{
+      font-family: "Karla", sans-serif;
+    }
+
+    @media (max-width: 430px){
+      .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+      }
+
+      .top-full{
+        grid-area: 1 / 1 / 2 / 3;
+      }
+
+      .bottom-left{
+        grid-area: 2 / 1 / 3 / 3 ;
+      }
+
+      .bottom-right{
+        grid-area: 3 / 1 / 4 / 3;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="top-full">
+     <h1>Join our community</h1>
+     <h2 class="yellow">30-day, hassle-free money back guarantee</h2>
+     <h3 class="normal">Gain access to our full library of tutorials along with expert code reviews.</h3>
+     <h3 class="normal">Perfect for any developers who are serious about honing their skills.</h3>
+    </div>
+
+    <div class="bottom-left">
+     <h2 class="content">Monthly Subscription</h2>
+     <p class="content"><span>&dollar;29</span> per month</p>
+     <p class="content">Full access for less than &dollar;1 a day</p>
+     <div class="bg-yellow">
+       <h3 class="content">Sign Up</h3>
+      </div>
+    </div>
+
+    <div class="bottom-right">
+     <h2 class="content">Why Us</h2>
+     <div class="align">
+       <p class="content">Tutorials by industry experts</p>
+       <p class="content">Peer &amp; expert code review</p>
+       <p class="content">Coding exercises</p>
+       <p class="content">Access to our GitHub repos</p>
+       <p class="content">Community forum</p>
+       <p class="content">Flashcard decks</p>
+       <p class="content">New videos every week</p>
+      </div>
+    </div>
+  
+    <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+      Coded by <a href="#">Pradyumna P Nadig</a>
+    </footer>
+  </div>
+</body>
+</html>
